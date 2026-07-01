@@ -1,0 +1,110 @@
+/* ============================================================
+   HOMEART × ADH Gallery — design tokens
+   Три темы (A/B/C) переключаются атрибутом [data-theme] на <html>.
+   Общий каркас (воздух, плоские формы, hairline) — в style.css.
+   ============================================================ */
+
+:root{
+  --radius:0;
+  --content-max:1280px;
+  --gutter:clamp(20px,4vw,64px);
+
+  --sp-1:8px;  --sp-2:16px; --sp-3:24px; --sp-4:32px;
+  --sp-5:48px; --sp-6:64px; --sp-7:96px; --sp-8:140px;
+
+  --ease:cubic-bezier(.22,.61,.36,1);
+  --dur:280ms;
+
+  --fs-eyebrow:11px;
+  --fs-cap:13px;
+  --fs-body:16px;
+  --fs-lead:19px;
+  --fs-h3:24px;
+  --fs-h2:clamp(28px,3vw,40px);
+  --fs-h1:clamp(38px,5.5vw,68px);
+  --fs-display:clamp(46px,7vw,92px);
+
+  --track-wide:.14em;
+  --track-wider:.22em;
+}
+
+/* ---------------- A · Тёплая галерея ---------------- */
+[data-theme="a"]{
+  --bg:#F4F1EA;
+  --bg-elev:#FAF8F3;
+  --ink:#1A1714;
+  --muted:#8A7F70;
+  --subtle:#A39788;
+  --line:#CFC8BB;
+  --accent:#3A5A78;
+  --accent-soft:#7D97AD;
+  --accent-2:#A85C32;
+
+  --dark-bg:#16161A;
+  --dark-ink:#F2EFE9;
+  --dark-muted:#9A958C;
+  --dark-line:rgba(242,239,233,.14);
+
+  --footer-bg:#16161A;
+  --footer-ink:#F2EFE9;
+  --footer-muted:#9A958C;
+
+  --font-head:'Cormorant',Georgia,serif;
+  --font-body:'Inter',-apple-system,'Segoe UI',sans-serif;
+  --font-quote:'Cormorant',Georgia,serif;
+  --head-weight:600;
+}
+
+/* ---------------- B · Тёмный зал ---------------- */
+[data-theme="b"]{
+  --bg:#141418;
+  --bg-elev:#1B1B20;
+  --ink:#F2EFE9;
+  --muted:#9A958C;
+  --subtle:#736E66;
+  --line:#2A2A30;
+  --accent:#C79A74;
+  --accent-soft:#E9D4BE;
+  --accent-2:#3A5A78;
+
+  --dark-bg:#0B0B0D;
+  --dark-ink:#F2EFE9;
+  --dark-muted:#8a857c;
+  --dark-line:rgba(242,239,233,.10);
+
+  --footer-bg:#0B0B0D;
+  --footer-ink:#F2EFE9;
+  --footer-muted:#736E66;
+
+  --font-head:'Playfair Display',Georgia,serif;
+  --font-body:'Manrope',-apple-system,'Segoe UI',sans-serif;
+  --font-quote:'Playfair Display',Georgia,serif;
+  --head-weight:600;
+}
+
+/* ---------------- C · Тихий модернизм ---------------- */
+[data-theme="c"]{
+  --bg:#EDE7DC;
+  --bg-elev:#F4F0E6;
+  --ink:#1A1714;
+  --muted:#7A7264;
+  --subtle:#978E7E;
+  --line:#D6CFC1;
+  --accent:#6E2B2B;
+  --accent-soft:#9A6A6A;
+  --accent-2:#5A4632;
+
+  --dark-bg:#1A1714;
+  --dark-ink:#EDE7DC;
+  --dark-muted:#A39786;
+  --dark-line:rgba(237,231,220,.12);
+
+  --footer-bg:#1A1714;
+  --footer-ink:#EDE7DC;
+  --footer-muted:#A39786;
+
+  --font-head:'Manrope',-apple-system,sans-serif;
+  --font-body:'Manrope',-apple-system,sans-serif;
+  --font-quote:'PT Serif',Georgia,serif;
+  --head-weight:700;
+}

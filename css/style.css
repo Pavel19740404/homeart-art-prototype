@@ -111,6 +111,13 @@ ul{padding:0;list-style:none}
 .ph-note{position:absolute;right:10px;top:10px;font-size:10px;letter-spacing:.06em;text-transform:uppercase;
   color:rgba(255,255,255,.75);background:rgba(0,0,0,.32);padding:4px 7px}
 
+/* real photos */
+.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.card:hover .shot img{transform:scale(1.035);transition:transform .6s var(--ease)}
+.hero-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.hero-full .obj{background:none}
+.hero-full .obj img{width:100%;height:100%;object-fit:contain;display:block}
+
 /* ---------- two doors ---------- */
 .doors{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--line)}
 .door{padding:var(--sp-6) var(--gutter);border-right:1px solid var(--line);transition:background var(--dur) var(--ease)}

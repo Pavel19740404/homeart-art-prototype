@@ -89,7 +89,7 @@ ul{padding:0;list-style:none}
 /* ---------- hero: full-bleed dark (B) ---------- */
 .hero-full{position:relative;min-height:640px;background:var(--dark-bg);border-bottom:1px solid var(--dark-line);overflow:hidden}
 .hero-full .spot{position:absolute;inset:0;background:radial-gradient(58% 65% at 52% 38%,rgba(199,154,116,.22),rgba(11,11,13,0) 72%)}
-.hero-full .obj{position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);width:38%;height:60%}
+.hero-full .obj{position:absolute;right:6%;top:50%;transform:translateY(-50%);width:52%;height:82%}
 .hero-full .cap{position:absolute;left:var(--gutter);bottom:var(--sp-6);max-width:46ch}
 .hero-full .cap .eyebrow{color:var(--accent-soft)}
 .hero-full h1{font-family:var(--font-head);font-weight:var(--head-weight);color:var(--dark-ink);font-size:var(--fs-h1);line-height:1.04;margin:16px 0 22px;letter-spacing:-.01em}
@@ -116,7 +116,7 @@ ul{padding:0;list-style:none}
 .card:hover .shot img{transform:scale(1.035);transition:transform .6s var(--ease)}
 .hero-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .hero-full .obj{background:none}
-.hero-full .obj img{width:100%;height:100%;object-fit:contain;display:block}
+.hero-full .obj img{width:100%;height:100%;object-fit:cover;object-position:center;display:block}
 
 /* ---------- two doors ---------- */
 .doors{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--line)}
